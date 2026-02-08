@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="name">Лучникова Наталья</string>
+    <string name="group">Б23-191-1</string>
+    <string name="email">lunava005@gmail.com</string>
+    <string name="app_name">Визитка</string>
+    <string name="phone">+7 (999) 123-45-67</string>
+</resources>
