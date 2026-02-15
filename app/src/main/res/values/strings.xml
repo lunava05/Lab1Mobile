@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">Lab1Mobile</string>
+    <string name="name">Лучникова Наталья</string>
+    <string name="group">Б23-191-1</string>
+    <string name="email">lunava005@gmail.com</string>
+    <string name="app_name">Business Card</string>
+    <string name="phone">+7 (999) 123-45-67</string>
 </resources>
